@@ -66,8 +66,8 @@ Key questions such as(SQL):
 6. Screenshots / Demos
 Show what the dashboard looks like. Example:
 
-![Dashboard](images/dashboard1.png)
-![Dashboard](images/dashboard2.png)
+![Dashboard](https://github.com/gautam-projects/Ride-Booking-Data-Analysis-Sql-powerbi-Excel/blob/793d50c4bc2dd1f427237c8a1c6b0537f55fc23a/Ride_booking_data_page1.png)
+![Dashboard](https://github.com/gautam-projects/Ride-Booking-Data-Analysis-Sql-powerbi-Excel/blob/793d50c4bc2dd1f427237c8a1c6b0537f55fc23a/Ride_booking_data_page3.png)
 
 
 
