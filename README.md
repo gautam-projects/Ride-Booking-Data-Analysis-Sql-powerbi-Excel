@@ -49,27 +49,14 @@ Key questions such as(powerbi):
 8. Ride Distance Distribution Per Day
 9. Driver Ratings Distribution
 
-Key questions such as(SQL):
-1. Retrieve all successful bookings:
-2. Find the average ride distance for each vehicle type:
-3. Get the total number of cancelled rides by customers:
-4. List the top 5 customers who booked the highest number of rides:
-5. Get the number of rides cancelled by drivers due to personal and car-related issues:
-6. Find the maximum and minimum driver ratings for Prime Sedan bookings:
-7. Retrieve all rides where payment was made using UPI:
-8. Find the average customer rating per vehicle type:
-9. Calculate the total booking value of rides completed successfully:
-10. List all incomplete rides along with the reason:
 
-
-
-6. Screenshots / Demos
+####### 6. Screenshots / Demos
 Show what the dashboard looks like. Example:
 
 ![Dashboard](https://github.com/gautam-projects/Ride-Booking-Data-Analysis-Sql-powerbi-Excel/blob/793d50c4bc2dd1f427237c8a1c6b0537f55fc23a/Ride_booking_data_page1.png)
 ![Dashboard](https://github.com/gautam-projects/Ride-Booking-Data-Analysis-Sql-powerbi-Excel/blob/793d50c4bc2dd1f427237c8a1c6b0537f55fc23a/Ride_booking_data_page3.png)
-
-
+![Dashboard](https://github.com/gautam-projects/Ride-Booking-Data-Analysis-Sql-powerbi-Excel/blob/23092b360a0147f877d31007ff7fce7b651c3ddd/Ride_booking_data_page4.png)
+![Dashboard](https://github.com/gautam-projects/Ride-Booking-Data-Analysis-Sql-powerbi-Excel/blob/23092b360a0147f877d31007ff7fce7b651c3ddd/Ride_booking_data_page2.png)
 
 
 
